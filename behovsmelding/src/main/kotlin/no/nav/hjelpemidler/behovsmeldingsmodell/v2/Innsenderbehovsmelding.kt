@@ -81,10 +81,10 @@ data class Innsenderbehovsmelding(
 data class Vedlegg(
         val id: UUID,
         val navn: String,
-        val type: VedleggType,
+        val type: Kodeverk<VedleggType>,
 )
 
-enum class VedleggType {
+enum class VedleggType: Kodeverk<VedleggType> {
     LEGEERKLÆRING_FOR_VARMEHJELPEMIDDEL,
     DØRAUTOMATIKK_DØR_BILDE,
     DØRAUTOMATIKK_DØR_PRODUSENT_DOKUMENTASJON,
@@ -279,7 +279,7 @@ data class Hjelpemiddel(
 
 data class Produktkategori(
         val id: UUID,
-        val type: ProduktkategoriType,
+        val type: Kodeverk<ProduktkategoriType>,
         val navn: String,
         val antall: Int,
         val delkontrakttittel: String,
@@ -298,11 +298,19 @@ data class ProduktlisteItem(
         val opplysninger: List<Opplysning> = emptyList(),
 )
 
-enum class ProduktkategoriType {
-    LYDOVERFØRINGSANLEGG, DØRAUTOMATIKK, STELLEBORD_VEGGMONTERT, KROPPSTØRKER, SPYL_OG_TØRKEFUNKSJON, TILSKUDD_RIMELIGE_HJELPEMIDLER, BADEKAR, STASJONÆR_RAMPE, PORTTELEFON
+enum class ProduktkategoriType: Kodeverk<ProduktkategoriType> {
+    LYDOVERFØRINGSANLEGG,
+    DØRAUTOMATIKK,
+    STELLEBORD_VEGGMONTERT,
+    KROPPSTØRKER,
+    SPYL_OG_TØRKEFUNKSJON,
+    TILSKUDD_RIMELIGE_HJELPEMIDLER,
+    BADEKAR,
+    STASJONÆR_RAMPE,
+    PORTTELEFON,
 }
 
-enum class ProduktkategoriKomponentType {
+enum class ProduktkategoriKomponentType: Kodeverk<ProduktkategoriKomponentType> {
     DØR
 }
 
@@ -312,7 +320,7 @@ enum class ProduktkategoriKomponentType {
  */
 data class ProduktkategoriKomponent(
     val id: String,
-    val type: ProduktkategoriKomponentType,
+    val type: Kodeverk<ProduktkategoriKomponentType>,
     val navn: String,
     val opplysninger: List<Opplysning>,
     val vedlegg: List<Vedlegg>,
