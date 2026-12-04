@@ -16,7 +16,7 @@ class EksternOppgavehendelseTest {
             hendelse.hendelsestype shouldBe EksternOppgavehendelse.Hendelse.Type.OPPGAVE_ENDRET
 
             utførtAv.id shouldBe NavIdent("Z123456")
-            utførtAv.enhetsnummer shouldBe Enhetsnummer("4715")
+            utførtAv.enhet shouldBe Enhetsnummer("4715")
 
             oppgave.oppgaveId shouldBe "987654321"
             oppgave.versjon shouldBe 3
