@@ -1,7 +1,7 @@
 [versions]
 confluent = "8.4.1"
 flyway = "13.13.0"
-graphql = "11.0.0"
+graphql = "11.1.0"
 jackson = "3.3.0"
 java = "25"
 junit = "6.1.3"
@@ -14,15 +14,15 @@ ktfmtGradle = "0.29.0"
 ktor = "3.6.2"
 logback = "1.6.8"
 micrometer = "1.18.0"
-mockk = "1.14.12"
+mockk = "1.14.13"
 openapi = "7.28.0"
-openhtmltopdf = "1.2.1"
+openhtmltopdf = "1.2.3"
 oracle = "23.26.4.0.0"
 prometheus = "1.10.0"
 rapidsAndRivers = "2026111908531795074794"
 slf4j = "2.0.20"
 spotless = "8.12.0"
-tbdLibs = "20261125.1015"
+tbdLibs = "20261202.0840"
 testcontainers = "2.0.5"
 tmsKtorTokenSupport = "5.0.6"
 
@@ -219,7 +219,7 @@ tokendings-exchange = { module = "no.nav.tms.token.support:tokendings-exchange",
 tokenx-validation = { module = "no.nav.tms.token.support:tokenx-validation", version.ref = "tmsKtorTokenSupport" }
 tokenx-validation-mock = { module = "no.nav.tms.token.support:tokenx-validation-mock", version.ref = "tmsKtorTokenSupport" }
 ucp11 = { module = "com.oracle.database.jdbc:ucp11", version.ref = "oracle" }
-unleash-client = "io.getunleash:unleash-client-java:12.3.2"
+unleash-client = "io.getunleash:unleash-client-java:12.3.3"
 urnlib = "de.slub-dresden:urnlib:4.0.0"
 valkey = "io.valkey:valkey-java:5.5.0"
 varsel-kotlin-builder = "no.nav.tms.varsel:kotlin-builder:2.2.0"
