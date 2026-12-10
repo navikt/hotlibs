@@ -1,6 +1,6 @@
 [versions]
 confluent = "8.4.1"
-flyway = "13.13.0"
+flyway = "13.14.0"
 graphql = "11.1.0"
 jackson = "3.3.0"
 java = "25"
@@ -22,7 +22,7 @@ prometheus = "1.10.0"
 rapidsAndRivers = "2026120808331796715208"
 slf4j = "2.0.20"
 spotless = "8.12.0"
-tbdLibs = "20261202.0840"
+tbdLibs = "20261210.0930"
 testcontainers = "2.0.5"
 tmsKtorTokenSupport = "5.0.6"
 
@@ -172,7 +172,7 @@ mockk = { module = "io.mockk:mockk-jvm", version.ref = "mockk" }
 mockk-context-parameters = { module = "io.mockk:mockk-context-parameters-jvm", version.ref = "mockk" }
 mustache = "com.github.spullara.mustache.java:compiler:0.9.14"
 netty-bom = "io.netty:netty-bom:4.2.22.Final"
-nimbus-jose-jwt = "com.nimbusds:nimbus-jose-jwt:10.11"
+nimbus-jose-jwt = "com.nimbusds:nimbus-jose-jwt:10.11.1"
 nocommons = "no.bekk.bekkopen:nocommons:0.17.0"
 ojdbc-bom = { module = "com.oracle.database.jdbc:ojdbc-bom", version.ref = "oracle" }
 ojdbc11 = { module = "com.oracle.database.jdbc:ojdbc11", version.ref = "oracle" }
@@ -188,11 +188,11 @@ postgresql = "org.postgresql:postgresql:42.7.15"
 prometheus-metrics-bom = { module = "io.prometheus:prometheus-metrics-bom", version.ref = "prometheus" }
 prometheus-metrics-core = { module = "io.prometheus:prometheus-metrics-core", version.ref = "prometheus" }
 prometheus-metrics-simpleclient-bridge = { module = "io.prometheus:prometheus-metrics-simpleclient-bridge", version.ref = "prometheus" }
-protobuf-bom = "com.google.protobuf:protobuf-bom:4.36.2"
+protobuf-bom = "com.google.protobuf:protobuf-bom:4.37.0"
 rapidsAndRivers = { module = "com.github.navikt:rapids-and-rivers", version.ref = "rapidsAndRivers" }
 rapidsAndRivers-api = { module = "com.github.navikt.rapids-and-rivers:rapids-and-rivers-api", version.ref = "rapidsAndRivers" }
 rapidsAndRivers-test = { module = "com.github.navikt.rapids-and-rivers:rapids-and-rivers-test", version.ref = "rapidsAndRivers" }
-redisson = "org.redisson:redisson:4.8.0"
+redisson = "org.redisson:redisson:4.9.0"
 slf4j-api = { module = "org.slf4j:slf4j-api", version.ref = "slf4j" }
 slf4j-bom = { module = "org.slf4j:slf4j-bom", version.ref = "slf4j" }
 slf4j-jcl-over-slf4j = { module = "org.slf4j:jcl-over-slf4j", version.ref = "slf4j" }
