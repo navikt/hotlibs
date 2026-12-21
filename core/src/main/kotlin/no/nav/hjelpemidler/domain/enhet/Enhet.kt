@@ -179,6 +179,12 @@ class Enhet(
             Enhet(nummer = "4720", navn = "Nav hjelpemiddelsentral Troms og Finnmark-Lakselv")
 
         /**
+         * @see <a href="https://norg2.intern.nav.no/norg2/api/v1/enhet/4782">NORG2</a>
+         */
+        val NAV_HØREAPPARAT_OG_ORTOPEDI =
+            Enhet(nummer = "4782", navn = "Nav høreapparat og ortopedi")
+
+        /**
          * @see <a href="https://norg2.intern.nav.no/norg2/api/v1/enhet/9999">NORG2</a>
          */
         val ANDRE_EKSTERNE =
@@ -212,6 +218,7 @@ class Enhet(
                 NAV_HJELPEMIDDELSENTRAL_NORDLAND,
                 NAV_HJELPEMIDDELSENTRAL_TROMS_OG_FINNMARK,
                 NAV_HJELPEMIDDELSENTRAL_TROMS_OG_FINNMARK_LAKSELV,
+                NAV_HØREAPPARAT_OG_ORTOPEDI,
                 ANDRE_EKSTERNE,
             ).associateBy(Enhet::nummer)
         }
