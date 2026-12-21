@@ -6,3 +6,5 @@ package no.nav.hjelpemidler.core
 interface ValueType<T : Any> {
     val value: T
 }
+
+inline fun <reified T : Any> Iterable<ValueType<T>>.toValueArray(): Array<T> = map { it.value }.toTypedArray<T>()
