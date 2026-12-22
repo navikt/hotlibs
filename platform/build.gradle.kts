@@ -9,6 +9,7 @@ javaPlatform {
 }
 
 dependencies {
+    api(platform(libs.asm.bom))
     api(platform(libs.jackson.bom))
     api(platform(libs.jackson2.bom))
     api(platform(libs.kotlin.bom))
@@ -29,7 +30,10 @@ dependencies {
         api(libs.java.jwt)
         api(libs.logback.classic)
         api(libs.logback.core)
+        api(libs.lz4.java)
+        api(libs.objenesis)
         api(libs.opentelemetry.api)
+        api(libs.snappy.java)
     }
 }
 

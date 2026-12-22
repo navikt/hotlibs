@@ -42,6 +42,7 @@ version-catalog-update = "nl.littlerobots.version-catalog-update:1.1.2"
 versions = "com.github.ben-manes.versions:0.67.0"
 
 [libraries]
+asm-bom = "org.ow2.asm:asm-bom:9.11.1"
 azure-exchange = { module = "no.nav.tms.token.support:azure-exchange", version.ref = "tmsKtorTokenSupport" }
 azure-validation = { module = "no.nav.tms.token.support:azure-validation", version.ref = "tmsKtorTokenSupport" }
 azure-validation-mock = { module = "no.nav.tms.token.support:azure-validation-mock", version.ref = "tmsKtorTokenSupport" }
@@ -164,6 +165,7 @@ logback-classic = { module = "ch.qos.logback:logback-classic", version.ref = "lo
 logback-core = { module = "ch.qos.logback:logback-core", version.ref = "logback" }
 logback-syslog4j = "com.papertrailapp:logback-syslog4j:1.0.0"
 logstash-logback-encoder = "net.logstash.logback:logstash-logback-encoder:9.0"
+lz4-java = "at.yawk.lz4:lz4-java:1.16.0"
 micrometer-bom = { module = "io.micrometer:micrometer-bom", version.ref = "micrometer" }
 micrometer-core = { module = "io.micrometer:micrometer-core", version.ref = "micrometer" }
 micrometer-registry-prometheus = { module = "io.micrometer:micrometer-registry-prometheus", version.ref = "micrometer" }
@@ -174,6 +176,7 @@ mustache = "com.github.spullara.mustache.java:compiler:0.9.14"
 netty-bom = "io.netty:netty-bom:4.2.22.Final"
 nimbus-jose-jwt = "com.nimbusds:nimbus-jose-jwt:10.11.1"
 nocommons = "no.bekk.bekkopen:nocommons:0.17.0"
+objenesis = "org.objenesis:objenesis:3.6"
 ojdbc-bom = { module = "com.oracle.database.jdbc:ojdbc-bom", version.ref = "oracle" }
 ojdbc11 = { module = "com.oracle.database.jdbc:ojdbc11", version.ref = "oracle" }
 ojdbc11-production = { module = "com.oracle.database.jdbc:ojdbc11-production", version.ref = "oracle" }
@@ -198,6 +201,7 @@ slf4j-bom = { module = "org.slf4j:slf4j-bom", version.ref = "slf4j" }
 slf4j-jcl-over-slf4j = { module = "org.slf4j:jcl-over-slf4j", version.ref = "slf4j" }
 slf4j-jdk-platform-logging = { module = "org.slf4j:slf4j-jdk-platform-logging", version.ref = "slf4j" }
 slf4j-simple = { module = "org.slf4j:slf4j-simple", version.ref = "slf4j" }
+snappy-java = "org.xerial.snappy:snappy-java:1.1.10.12"
 spotless-gradle-plugin = { module = "com.diffplug.spotless:spotless-plugin-gradle", version.ref = "spotless" }
 swagger-annotations = "io.swagger.core.v3:swagger-annotations:3.0.0"
 swagger-parser-v3 = "io.swagger.parser.v3:swagger-parser-v3:2.1.49"
