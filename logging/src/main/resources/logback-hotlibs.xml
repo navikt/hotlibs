@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <configuration>
     <appender name="appLog" class="ch.qos.logback.core.ConsoleAppender">
-        <encoder class="net.logstash.logback.encoder.LogstashEncoder" />
+        <encoder class="net.logstash.logback.encoder.LogstashEncoder"/>
         <filter class="ch.qos.logback.core.filter.EvaluatorFilter">
             <evaluator class="ch.qos.logback.classic.boolex.OnMarkerEvaluator">
                 <marker>TEAM_LOGS</marker>
@@ -18,7 +18,7 @@
         <reconnectionDelay>1 second</reconnectionDelay>
         <encoder class="net.logstash.logback.encoder.LogstashEncoder">
             <customFields>
-                {"google_cloud_project":"${GOOGLE_CLOUD_PROJECT}","nais_namespace_name":"${NAIS_NAMESPACE}","nais_pod_name":"${HOSTNAME}","nais_container_name":"${NAIS_APP_NAME}"}
+                {"google_cloud_project":"${GOOGLE_CLOUD_PROJECT}","nais_namespace_name":"${NAIS_NAMESPACE}","nais_pod_name":"${NAIS_POD_NAME}","nais_container_name":"${NAIS_APP_NAME}"}
             </customFields>
             <includeContext>false</includeContext>
         </encoder>
@@ -36,21 +36,21 @@
         <destination>team-logs.nais-system:5170</destination>
         <encoder class="net.logstash.logback.encoder.LogstashEncoder">
             <customFields>
-                {"google_cloud_project":"${GOOGLE_CLOUD_PROJECT}","nais_namespace_name":"${NAIS_NAMESPACE}","nais_pod_name":"${HOSTNAME}","nais_container_name":"${NAIS_APP_NAME}"}
+                {"google_cloud_project":"${GOOGLE_CLOUD_PROJECT}","nais_namespace_name":"${NAIS_NAMESPACE}","nais_pod_name":"${NAIS_POD_NAME}","nais_container_name":"${NAIS_APP_NAME}"}
             </customFields>
             <includeContext>false</includeContext>
         </encoder>
     </appender>
 
     <root level="${ROOT_LOG_LEVEL:-INFO}">
-        <appender-ref ref="appLog" />
-        <appender-ref ref="teamLogs" />
+        <appender-ref ref="appLog"/>
+        <appender-ref ref="teamLogs"/>
     </root>
 
     <!-- Deprecated: Fjernes når ingen app-er lenger bruker logger "tjenestekall". -->
     <logger name="tjenestekall" level="${SECURE_LOG_LEVEL:-INFO}" additivity="false">
-        <appender-ref ref="secureLog" />
+        <appender-ref ref="secureLog"/>
     </logger>
 
-    <include optional="true" resource="logback-include.xml" />
+    <include optional="true" resource="logback-include.xml"/>
 </configuration>
