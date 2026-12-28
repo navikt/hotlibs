@@ -4,7 +4,7 @@ import com.fasterxml.jackson.annotation.JsonAlias
 import com.fasterxml.jackson.annotation.JsonSubTypes
 import com.fasterxml.jackson.annotation.JsonTypeInfo
 import no.nav.hjelpemidler.behovsmeldingsmodell.TilknyttetSøknad
-import no.nav.hjelpemidler.core.ValueType
+import no.nav.hjelpemidler.core.ValueWrapper
 import java.time.Instant
 
 @JsonTypeInfo(
@@ -25,7 +25,7 @@ sealed interface Fagsak : TilknyttetSøknad {
     /**
      * FagsakId i SAF/Joark.
      */
-    sealed interface Id : ValueType<String>
+    sealed interface Id : ValueWrapper<String>
 
     /**
      * Fagsaksystem i SAF/Joark.

@@ -4,11 +4,11 @@ import de.slub.urn.NID_RFC8141
 import de.slub.urn.NamespaceIdentifier
 import de.slub.urn.URN
 import de.slub.urn.URNSyntaxError
-import no.nav.hjelpemidler.core.ValueType
+import no.nav.hjelpemidler.core.ValueWrapper
 import java.util.UUID
 
 @JvmInline
-value class EksternReferanseId(override val value: String) : ValueType<String> {
+value class EksternReferanseId(override val value: String) : ValueWrapper<String> {
     init {
         require(value.length <= MAX_LENGTH && value matches PATTERN) {
             "'$value' er ikke en gyldig EksternReferanseId"

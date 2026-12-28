@@ -1,13 +1,13 @@
 package no.nav.hjelpemidler.domain.id
 
 import com.fasterxml.jackson.annotation.JsonValue
-import no.nav.hjelpemidler.core.ValueType
+import no.nav.hjelpemidler.core.ValueWrapper
 import java.nio.charset.Charset
 
 /**
  * Abstrakt klasse for implementasjon av sterke typer for ulike identifikatorer.
  */
-abstract class Id<T : Comparable<T>>(override val value: T) : Comparable<Id<T>>, ValueType<T> {
+abstract class Id<T : Comparable<T>>(override val value: T) : Comparable<Id<T>>, ValueWrapper<T> {
     fun toByteArray(charset: Charset = Charsets.UTF_8): ByteArray = toString().toByteArray(charset)
 
     fun toJson(): String = "\"$value\""
