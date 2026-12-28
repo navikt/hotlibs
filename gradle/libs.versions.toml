@@ -16,7 +16,7 @@ logback = "1.6.10"
 micrometer = "1.18.1"
 mockk = "1.14.13"
 openapi = "7.28.0"
-openhtmltopdf = "1.3.0"
+openhtmltopdf = "1.5.7"
 oracle = "23.26.4.0.0"
 prometheus = "1.10.0"
 rapidsAndRivers = "2026120808331796715208"
@@ -38,7 +38,7 @@ ktor = { id = "io.ktor.plugin", version.ref = "ktor" }
 openapi = { id = "org.openapi.generator", version.ref = "openapi" }
 shadow = "com.github.johnrengelman.shadow:8.1.1"
 spotless = { id = "com.diffplug.spotless", version.ref = "spotless" }
-version-catalog-update = "nl.littlerobots.version-catalog-update:1.1.2"
+version-catalog-update = "nl.littlerobots.version-catalog-update:1.1.3"
 versions = "com.github.ben-manes.versions:0.67.0"
 
 [libraries]
@@ -48,7 +48,7 @@ azure-validation = { module = "no.nav.tms.token.support:azure-validation", versi
 azure-validation-mock = { module = "no.nav.tms.token.support:azure-validation-mock", version.ref = "tmsKtorTokenSupport" }
 cache-api = "javax.cache:cache-api:1.1.1"
 caffeine = "com.github.ben-manes.caffeine:caffeine:3.3.1"
-classgraph = "io.github.classgraph:classgraph:6.0.3"
+classgraph = "io.github.classgraph:classgraph:6.0.4"
 commons-codec = "commons-codec:commons-codec:1.23.0"
 commons-compress = "org.apache.commons:commons-compress:1.28.0"
 commons-csv = "org.apache.commons:commons-csv:1.14.1"
@@ -165,7 +165,7 @@ logback-classic = { module = "ch.qos.logback:logback-classic", version.ref = "lo
 logback-core = { module = "ch.qos.logback:logback-core", version.ref = "logback" }
 logback-syslog4j = "com.papertrailapp:logback-syslog4j:1.0.0"
 logstash-logback-encoder = "net.logstash.logback:logstash-logback-encoder:9.0"
-lz4-java = "at.yawk.lz4:lz4-java:1.16.0"
+lz4-java = "at.yawk.lz4:lz4-java:1.17.0"
 micrometer-bom = { module = "io.micrometer:micrometer-bom", version.ref = "micrometer" }
 micrometer-core = { module = "io.micrometer:micrometer-core", version.ref = "micrometer" }
 micrometer-registry-prometheus = { module = "io.micrometer:micrometer-registry-prometheus", version.ref = "micrometer" }
@@ -186,7 +186,7 @@ openhtmltopdf-pdfbox = { module = "io.github.openhtmltopdf:openhtmltopdf-pdfbox"
 openhtmltopdf-slf4j = { module = "io.github.openhtmltopdf:openhtmltopdf-slf4j", version.ref = "openhtmltopdf" }
 openhtmltopdf-svg-support = { module = "io.github.openhtmltopdf:openhtmltopdf-svg-support", version.ref = "openhtmltopdf" }
 opentelemetry-api = "io.opentelemetry:opentelemetry-api:1.69.1"
-owasp-java-html-sanitizer = "com.googlecode.owasp-java-html-sanitizer:owasp-java-html-sanitizer:20261110.1"
+owasp-java-html-sanitizer = "com.googlecode.owasp-java-html-sanitizer:owasp-java-html-sanitizer:20261228.1"
 postgresql = "org.postgresql:postgresql:42.7.15"
 prometheus-metrics-bom = { module = "io.prometheus:prometheus-metrics-bom", version.ref = "prometheus" }
 prometheus-metrics-core = { module = "io.prometheus:prometheus-metrics-core", version.ref = "prometheus" }
@@ -201,7 +201,7 @@ slf4j-bom = { module = "org.slf4j:slf4j-bom", version.ref = "slf4j" }
 slf4j-jcl-over-slf4j = { module = "org.slf4j:jcl-over-slf4j", version.ref = "slf4j" }
 slf4j-jdk-platform-logging = { module = "org.slf4j:slf4j-jdk-platform-logging", version.ref = "slf4j" }
 slf4j-simple = { module = "org.slf4j:slf4j-simple", version.ref = "slf4j" }
-snappy-java = "org.xerial.snappy:snappy-java:1.1.10.12"
+snappy-java = "org.xerial.snappy:snappy-java:1.1.10.13"
 spotless-gradle-plugin = { module = "com.diffplug.spotless:spotless-plugin-gradle", version.ref = "spotless" }
 swagger-annotations = "io.swagger.core.v3:swagger-annotations:3.0.0"
 swagger-parser-v3 = "io.swagger.parser.v3:swagger-parser-v3:2.1.49"
